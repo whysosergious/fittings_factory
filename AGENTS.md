@@ -20,3 +20,5 @@ Static one-page site (Russian landing page for «Завод Металлист»
 - Page content is Russian; keep `lang="ru"` and write UI copy in Russian.
 - Footer placeholders (`[[address]]`, `[[email@email.em]]`, `+7 (000) 000-00-00`) are unfilled on purpose; real contact data is in the contact card higher up the page.
 - Large photos reference remote `googleusercontent.com` URLs (AI-generated stand-ins); treat them as temporary placeholders, not assets to preserve.
+- The price-list links carry a cache-busting `?v=<first 8 chars of md5>` (`public/pricelist_by.pdf?v=…` in `index.html` ×2 and `src/pages/documents.html`). After replacing the PDF, bump it:
+  `V=$(md5sum public/pricelist_by.pdf | cut -c1-8); sed -i -E "s#(public/pricelist_by\.pdf)(\?v=[0-9a-f]+)?\"#\1?v=$V\"#g" index.html src/pages/documents.html`
