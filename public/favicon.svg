@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- hex nut logo for light backgrounds (browser tabs, print) -->
+  <path d="M24 2l19.1 11v22L24 46 4.9 35V13z" fill="#e3000f" />
+  <path d="M30.6 17.4A9.3 9.3 0 1 0 30.6 30.6" fill="none" stroke="#fff" stroke-width="5.8" stroke-linecap="round" />
+</svg>

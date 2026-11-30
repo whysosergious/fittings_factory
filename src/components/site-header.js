@@ -73,7 +73,7 @@ export class SiteHeader extends HTMLElement {
     // To keep static file:// compatible, use relative that works from root index and from src/pages via JS adjustment later.
     // Simplest: use relative to site root with leading slash would break file:// but works with http server from root.
     // We provide both: data attributes allow override; fallback to public/ with path correction.
-    const logoSrc = this.getAttribute("logo-src") || this.resolvePublicPath("public/fittings_logo.svg");
+    const logoSrc = this.getAttribute("logo-src") || this.resolvePublicPath("public/saplaer_logo.svg");
     const phoneIcon = this.resolvePublicPath("public/icons/phone.svg");
     const mailIcon = this.resolvePublicPath("public/icons/mail.svg");
 
@@ -92,8 +92,9 @@ export class SiteHeader extends HTMLElement {
     this.innerHTML = `
       <header class="header">
         <div class="header-inner">
-          <a class="logo" href="/" aria-label="[[COMPANY_NAME_PLACEHOLDER]] — на главную">
-            <img src="${logoSrc}" alt="[[COMPANY_NAME_PLACEHOLDER]]" width="40" height="40" />
+          <a class="logo" href="/" aria-label="ООО «Саплаер» — на главную">
+            <img src="${logoSrc}" alt="ООО «Саплаер»" width="40" height="40" />
+            <span class="logo-text">Саплаер</span>
           </a>
 
           <nav class="header-nav" aria-label="Основная навигация">
@@ -130,6 +131,7 @@ export class SiteHeader extends HTMLElement {
           ${navLinksMobile}
         </nav>
         <div class="mobile-drawer-contacts">
+          <p class="contact-company">ООО «Саплаер»</p>
           <a class="contact-phone" href="${PHONE_HREF}">${PHONE_LABEL}</a>
           <p>ПН–ПТ с 8:00 до 17:00<br><a href="${EMAIL_HREF}">${EMAIL_LABEL}</a></p>
         </div>

@@ -45,6 +45,7 @@ export class SiteFooter extends HTMLElement {
           </div>
                     <div class="footer-contacts" id="contacts">
             <h4 class="footer-title">Контакты</h4>
+            <p class="contact-company">ООО «Саплаер»</p>
             <a class="contact-phone" href="tel:+375296129636">+375 (29) 612-96-36</a>
             <ul class="contact-list">
               <li class="contact-list-item">
@@ -62,7 +63,7 @@ export class SiteFooter extends HTMLElement {
               </li>
             </ul>
           </div>
-          <div class="footer-copyright"><p>© WSS «Fittings Factory»</p>
+          <div class="footer-copyright"><p>© WSS «Саплаер»</p>
           </div>
         </div>
       </footer>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Саплаер">
+  <!-- hex nut, the bore is the letter «С»; for dark/red backgrounds -->
+  <path d="M24 3l18.2 10.5v21L24 45 5.8 34.5v-21z" fill="#fff" />
+  <path d="M30.4 17.6A9 9 0 1 0 30.4 30.4" fill="none" stroke="#e3000f" stroke-width="5.5" stroke-linecap="round" />
+</svg>

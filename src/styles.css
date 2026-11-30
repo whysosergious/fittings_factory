@@ -107,9 +107,21 @@ img {
   flex-shrink: 0;
 }
 
+.logo {
+  gap: 0.5rem;
+  color: #fff;
+}
+
 .logo img {
   width: 40px;
   height: 40px;
+}
+
+.logo-text {
+  font-size: 1.375rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1;
 }
 
 /* Desktop nav – hidden on mobile */
@@ -542,6 +554,19 @@ img {
   padding-bottom: 2.5rem;
 }
 
+.about-lead {
+  max-width: 48rem;
+  margin: 0 auto 2rem;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--gray-600);
+}
+
+.about-lead strong {
+  color: var(--text-dark);
+}
+
 .about-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -845,6 +870,17 @@ img {
   font-size: clamp(1.1rem, 3.5vw, 1.45rem);
   letter-spacing: -0.01em;
   line-height: 1.2;
+}
+
+.contact-company {
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.mobile-drawer-contacts .contact-company {
+  margin-top: 0;
+  font-size: 0.9375rem;
+  color: var(--text-dark);
 }
 
 .footer-contacts .contact-list {
