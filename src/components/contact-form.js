@@ -12,7 +12,7 @@
 
 const RESEND_API_URL = "https://resend-api-plum.vercel.app/api/send";
 const RESEND_API_KEY = "f0a48f472737317bf367fe0cf1a704c3fe06e219ce4d08b24a651af74456a5cb";
-const RESEND_TO_EMAIL = "zergski@gmail.com";
+const RESEND_TO_EMAIL = "skarankevich@yandex.by";
 
 /**
  * @element contact-form
